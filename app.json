@@ -1,36 +1,39 @@
 {
   "expo": {
-    "name": "year-in-color-rn",
-    "slug": "year-in-color-rn",
+    "name": "Year in Color",
+    "slug": "year-in-color",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "yearincolorrn",
-    "userInterfaceStyle": "automatic",
+    "scheme": "yearincolor",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#3a4a43",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yearincolor.notebook"
     },
     "android": {
+      "package": "com.yearincolor.notebook",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#3a4a43",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundImage": "./assets/images/android-icon-background.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
       "expo-router",
+      "expo-font",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#3a4a43",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 200
         }
       ]
     ],
