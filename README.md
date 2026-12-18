@@ -33,8 +33,8 @@ No Expo Go? Here's what the app looks like.
 You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
-git clone https://github.com/MehinHuseynova/year-in-color.git
-cd year-in-color
+git clone https://github.com/MehinHuseynova/habit-bloom.git
+cd habit-bloom
 npm install
 npx expo start
 ```
